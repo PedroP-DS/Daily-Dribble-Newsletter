@@ -1,19 +1,12 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+# ⚽ The Daily Dribble
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+A newsletter sign-up page for a fictional soccer publication, built as a hands-on **HTML5** and **CSS3** practice project.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could go further with one of our advanced courses 🚀
+## 🎯 About the Project
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+**The Daily Dribble** is a centered email capture card for a daily newsletter featuring soccer stories, interviews, and breaking news from on and off the pitch.
 
-Happy Coding!
+## 🛠️ Technologies Used
+
+- **HTML5** — Page structure (`h1`, `img`, `p`, `button`, `footer`).
+- **CSS3** — Styling, typography, Box Model, and layout with **Flexbox**.
